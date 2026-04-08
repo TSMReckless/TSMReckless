@@ -1,14 +1,14 @@
-# Hi, I'm TSMReckless
+# TSMReckless
 
-I build modern apps and internal tools with a focus on practical, maintainable solutions.
+Building practical apps and internal tools with a focus on modernization, maintainability, and clean architecture.
 
-## What I'm working on
+## Current work
 
-- Modernizing legacy business workflows into cleaner TypeScript-based systems
-- Building cross-platform apps with React Native and Expo
-- Developing backend services with Fastify and SQL Server integrations
+- [FlowLogic](https://github.com/TSMReckless/FlowLogic): modernization workspace for a legacy business system
+- Cross-platform app development with React Native and Expo
+- Backend services with Fastify and SQL Server integration
 
-## Tech I use
+## Stack
 
 - TypeScript
 - React Native
@@ -16,6 +16,8 @@ I build modern apps and internal tools with a focus on practical, maintainable s
 - Fastify
 - SQL Server
 
-## Current focus
+## Focus
 
-- FlowLogic modernization
+- Turning legacy workflows into structured TypeScript systems
+- Building maintainable internal products
+- Improving UI, API boundaries, and developer workflow
